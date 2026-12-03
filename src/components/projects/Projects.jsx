@@ -44,13 +44,6 @@ const portfolioData = [
     github: "https://github.com/amrdrazz/7arefa",
     demo: "https://7arefa.vercel.app/",
   },
-  {
-    id: 6,
-    image: IMG6,
-    title: "Portfolio Item 6",
-    github: "https://github.com/project6",
-    demo: "https://demo6.com",
-  },
 ];
 
 function Projects() {
