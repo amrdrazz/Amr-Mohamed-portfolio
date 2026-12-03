@@ -26,7 +26,7 @@ function Skills() {
     <section className="skills" id="skills">
       <div className="top_section">
         <h5>What Skills I Have</h5>
-        <h2>My Expreience</h2>
+        <h2>My Experience</h2>
       </div>
 
       <div className="container skills_container">
@@ -37,7 +37,7 @@ function Skills() {
             </div>
             <div className="content">
               <h4>{title}</h4>
-              <p className="text_light">{disc}</p>
+              <p className="text-light">{disc}</p>
             </div>
           </article>
         ))}
